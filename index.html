@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loca-Tudo Campinas - Locação de Máquinas e Ferramentas Profissionais</title>
+    <meta name="description" content="Há 35 anos no mercado. Locação de máquinas e ferramentas elétricas em Campinas. Makita, Bosch e Dewalt. Assistência técnica autorizada. WhatsApp: (19) 99770-2782">
+    <meta name="author" content="Loca-Tudo Campinas">
+    <meta name="keywords" content="locação máquinas campinas, aluguel ferramentas elétricas, martelete rompedor, betoneira, makita, bosch, dewalt, equipamentos profissionais">
+
+    <meta property="og:title" content="Loca-Tudo Campinas - Locação de Máquinas e Ferramentas Profissionais">
+    <meta property="og:description" content="35 anos de experiência em ferramentas elétricas. Agora também locação de equipamentos profissionais em Campinas.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/logo-locatudo.png">
+    <link rel="shortcut icon" type="image/png" href="assets/logo-locatudo.png">
+    <link rel="apple-touch-icon" href="assets/logo-locatudo.png">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo-link" onclick="scrollToTop(event)">
+                <img src="assets/logo-locatudo.png" alt="Loca-Tudo Campinas" class="logo">
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop">
+                <a href="#equipamentos" class="nav-link" onclick="smoothScroll(event, '#equipamentos')">Equipamentos</a>
+                <a href="#sobre" class="nav-link" onclick="smoothScroll(event, '#sobre')">Sobre</a>
+                <a href="#contato" class="nav-link" onclick="smoothScroll(event, '#contato')">Contato</a>
+            </nav>
+
+            <!-- Desktop CTA -->
+            <div class="header-cta-desktop">
+                <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg">
+                    Orçamento Rápido
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()" id="mobileMenuBtn">
+                <i data-lucide="menu" class="menu-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <nav class="mobile-nav">
+                <a href="#equipamentos" class="mobile-nav-link" onclick="smoothScroll(event, '#equipamentos'); toggleMobileMenu()">Equipamentos</a>
+                <a href="#sobre" class="mobile-nav-link" onclick="smoothScroll(event, '#sobre'); toggleMobileMenu()">Sobre</a>
+                <a href="#contato" class="mobile-nav-link" onclick="smoothScroll(event, '#contato'); toggleMobileMenu()">Contato</a>
+                <div class="mobile-cta">
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-block">
+                        Orçamento Rápido
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <i data-lucide="award" class="badge-icon"></i>
+                    <span>35 anos de experiência</span>
+                </div>
+                <h1 class="hero-title">
+                    Locação de Máquinas e Ferramentas em Campinas
+                    <span class="text-accent">com quem entende do assunto</span>
+                </h1>
+                <p class="hero-description">
+                    Há 35 anos no mercado, somos referência em ferramentas elétricas e
+                    agora também na locação de equipamentos profissionais.
+                </p>
+                <div class="hero-cta">
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg">
+                        Peça um orçamento agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Differentials Section - Floating Cards -->
+    <section id="diferenciais" class="differentials">
+        <div class="container">
+            <div class="differentials-grid">
+                <div class="differential-card">
+                    <div class="card-icon">
+                        <i data-lucide="shield" class="icon"></i>
+                    </div>
+                    <h3 class="card-title">Assistência técnica autorizada</h3>
+                </div>
+                <div class="differential-card">
+                    <div class="card-icon">
+                        <i data-lucide="check-circle-2" class="icon"></i>
+                    </div>
+                    <h3 class="card-title">Equipamentos revisados e prontos para uso</h3>
+                </div>
+                <div class="differential-card">
+                    <div class="card-icon">
+                        <i data-lucide="clock" class="icon"></i>
+                    </div>
+                    <h3 class="card-title">Atendimento rápido e prático</h3>
+                </div>
+                <div class="differential-card">
+                    <div class="card-icon">
+                        <i data-lucide="users" class="icon"></i>
+                    </div>
+                    <h3 class="card-title">Equipe técnica especializada</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Section -->
+    <section id="equipamentos" class="equipment">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Encontre o equipamento ideal para sua obra ou serviço</h2>
+                <h3 class="section-subtitle">
+                    Trabalhamos apenas com marcas líderes — Makita, Bosch e Dewalt —
+                    garantindo qualidade e segurança em cada locação.
+                </h3>
+            </div>
+
+            <div class="equipment-grid" id="equipmentGrid">
+                <!-- Initial Equipment (16 items) -->
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-2-vibrador.webp" alt="Vibrador de Concreto">
+                    </div>
+                    <p class="equipment-name">Vibrador de Concreto</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-1-mini-tupia.jpg" alt="Misturador Elétrico">
+                    </div>
+                    <p class="equipment-name">Misturador Elétrico</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-3-martelete-3kg.webp" alt="Martelete 3kg">
+                    </div>
+                    <p class="equipment-name">Martelete 3kg</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-4-martelete-bateria.jpg" alt="Martelete 3k (Bateria)">
+                    </div>
+                    <p class="equipment-name">Martelete 3k (Bateria)</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-5-martelo-5kg.jpg" alt="Martelo 5kg">
+                    </div>
+                    <p class="equipment-name">Martelo 5kg</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-6-martelete-7kg.webp" alt="Martelete 7kg">
+                    </div>
+                    <p class="equipment-name">Martelete 7kg</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-7-martelo-10kg.webp" alt="Martelo 10kg">
+                    </div>
+                    <p class="equipment-name">Martelo 10kg</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-8-martelo-20kg.webp" alt="Martelo 20kg">
+                    </div>
+                    <p class="equipment-name">Martelo 20kg</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-9-martelo-30kg.jpg" alt="Martelo 30kg">
+                    </div>
+                    <p class="equipment-name">Martelo 30kg</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-10-aparador-cerca.jpg" alt="Aparador de Cerca Viva">
+                    </div>
+                    <p class="equipment-name">Aparador de Cerca Viva</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-11-motosserra.jpg" alt="Motosserra a Bateria">
+                    </div>
+                    <p class="equipment-name">Motosserra a Bateria</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-12-multifuncional.webp" alt="Multifuncional a Bateria">
+                    </div>
+                    <p class="equipment-name">Multifuncional a Bateria</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-13-podador-galhos.webp" alt="Haste Podador de Galhos">
+                    </div>
+                    <p class="equipment-name">Haste Podador de Galhos</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-14-haste-rocadeira.webp" alt="Haste Roçadeira">
+                    </div>
+                    <p class="equipment-name">Haste Roçadeira</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-15-extratora.webp" alt="Extratora de Estofados">
+                    </div>
+                    <p class="equipment-name">Extratora de Estofados</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-image">
+                        <img src="assets/equipment-16-lavadora.webp" alt="Lavadora de Alta Pressão">
+                    </div>
+                    <p class="equipment-name">Lavadora de Alta Pressão</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <!-- Additional Equipment (hidden initially) -->
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-17-lixadeira-orbital.jpg" alt="Lixadeira Orbital">
+                    </div>
+                    <p class="equipment-name">Lixadeira Orbital</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-18-lixadeira-teto.webp" alt="Lixadeira de teto e Parede">
+                    </div>
+                    <p class="equipment-name">Lixadeira de teto e Parede</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-19-esmerilhadeira-bateria.webp" alt="Esmerilhadeira Angular a Bateria">
+                    </div>
+                    <p class="equipment-name">Esmerilhadeira Angular a Bateria</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-20-esmerilhadeira-7.jpg" alt="Esmerilhadeira Angular 7''">
+                    </div>
+                    <p class="equipment-name">Esmerilhadeira Angular 7''</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-21-esmerilhadeira-9.png" alt="Esmerilhadeira Angular 9''">
+                    </div>
+                    <p class="equipment-name">Esmerilhadeira Angular 9''</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-22-parafusadeira.webp" alt="Parafusadeira/Furadeira a Bateria">
+                    </div>
+                    <p class="equipment-name">Parafusadeira/Furadeira a Bateria</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-23-chave-impacto.webp" alt="Chave de Impacto a Bateria">
+                    </div>
+                    <p class="equipment-name">Chave de Impacto a Bateria</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-24-serra-circular.webp" alt="Serra Circular">
+                    </div>
+                    <p class="equipment-name">Serra Circular</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-25-serra-marmore-4.webp" alt="Serra Mármore 4''">
+                    </div>
+                    <p class="equipment-name">Serra Mármore 4''</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-26-serra-marmore-5.webp" alt="Serra Mármore 5''">
+                    </div>
+                    <p class="equipment-name">Serra Mármore 5''</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-27-serra-esquadria.webp" alt="Serra de Esquadria">
+                    </div>
+                    <p class="equipment-name">Serra de Esquadria</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-28-serra-sabre.webp" alt="Serra Sabre a Bateria">
+                    </div>
+                    <p class="equipment-name">Serra Sabre a Bateria</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-29-serra-tico-tico.webp" alt="Serra Tico-Tico">
+                    </div>
+                    <p class="equipment-name">Serra Tico-Tico</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-30-mini-tupia.jpg" alt="Mini Tupia Elétrica">
+                    </div>
+                    <p class="equipment-name">Mini Tupia Elétrica</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-31-refletor-led.webp" alt="Refletor LED a Bateria">
+                    </div>
+                    <p class="equipment-name">Refletor LED a Bateria</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-32-nivel-laser.avif" alt="Nível a Laser">
+                    </div>
+                    <p class="equipment-name">Nível a Laser</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-33-autotransformador.jpg" alt="Autotransformador">
+                    </div>
+                    <p class="equipment-name">Autotransformador</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+
+                <div class="equipment-card hidden" data-additional>
+                    <div class="equipment-image">
+                        <img src="assets/equipment-34-caca-vazamento.jpg" alt="Caça Vazamento - Geofone Eletrônico">
+                    </div>
+                    <p class="equipment-name">Caça Vazamento - Geofone Eletrônico</p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+            </div>
+
+            <div class="equipment-cta">
+                <button class="btn btn-outline btn-lg" id="showMoreBtn" onclick="showMoreEquipment()">
+                    <i data-lucide="chevron-down" class="btn-icon"></i>
+                    Ver mais equipamentos
+                </button>
+                <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg hidden" id="contactBtn">
+                    <i data-lucide="phone" class="btn-icon"></i>
+                    Fale com um consultor técnico
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-content">
+                <!-- Left Column - Text -->
+                <div class="about-text">
+                    <h2 class="section-title">35 anos de experiência agora também no aluguel de máquinas</h2>
+                    <div class="about-description">
+                        <p>
+                            Somos uma empresa com mais de três décadas de história no ramo de
+                            ferramentas elétricas. Atuamos como assistência técnica autorizada,
+                            distribuidores de peças de reposição e revenda oficial de acessórios
+                            das melhores marcas do mercado.
+                        </p>
+                        <p>
+                            Em janeiro de 2025, demos um novo passo e adquirimos a franquia
+                            Loca-Tudo, ampliando nosso portfólio e trazendo para Campinas uma
+                            experiência completa em locação de máquinas e equipamentos
+                            profissionais.
+                        </p>
+                        <p>
+                            Nosso compromisso é oferecer praticidade, confiança e atendimento
+                            técnico de excelência — seja para construtoras, prestadores de
+                            serviço ou clientes domésticos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column - Image -->
+                <div class="about-image">
+                    <img src="assets/loja-locatudo-campinas.png" alt="Oficina profissional Loca-Tudo Campinas">
+                </div>
+            </div>
+
+            <!-- CTA Card -->
+            <div class="about-cta-card">
+                <div class="cta-card-content">
+                    <h3 class="cta-title">Pronto para acelerar sua obra?</h3>
+                    <p class="cta-description">
+                        Peça seu orçamento com a Loca-Tudo Campinas e conte com equipamentos de qualidade,
+                        assistência técnica especializada e o melhor atendimento da região.
+                    </p>
+                    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg">
+                        Solicitar Orçamento Agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <!-- Left Column - Title and Contact Info -->
+                <div class="contact-info">
+                    <h2 class="section-title">Fale com a Loca-Tudo Campinas</h2>
+                    <p class="contact-description">
+                        Entre em contato conosco e tire todas as suas dúvidas. Nossa equipe está pronta para atendê-lo e oferecer as melhores soluções em locação de equipamentos.
+                    </p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="map-pin" class="icon"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-label">Endereço</h3>
+                                <p class="contact-text">
+                                    Rua do Açúcar, 107 – Jd. Chapadão<br>
+                                    Campinas/SP
+                                </p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="phone" class="icon"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-label">WhatsApp</h3>
+                                <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                    (19) 99770-2782
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="mail" class="icon"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-label">Email</h3>
+                                <a href="mailto:locatudocampinas@centraltecmf.com.br" class="contact-link">
+                                    locatudocampinas@centraltecmf.com.br
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i data-lucide="instagram" class="icon"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 class="contact-label">Instagram</h3>
+                                <a href="https://instagram.com/centraltecmf" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                    @centraltecmf
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - CTA Card -->
+                <div class="contact-cta-card">
+                    <div class="contact-cta-content">
+                        <div class="cta-icon-circle">
+                            <i data-lucide="phone" class="cta-icon"></i>
+                        </div>
+                        <h3 class="cta-card-title">Pronto para começar seu projeto?</h3>
+                        <p class="cta-card-description">
+                            Solicite um orçamento agora mesmo pelo WhatsApp e receba atendimento rápido e personalizado.
+                        </p>
+                        <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg btn-block">
+                            <i data-lucide="phone" class="btn-icon"></i>
+                            Chamar no WhatsApp
+                        </a>
+                        <p class="cta-note">Respondemos em minutos durante o horário comercial</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="footer-text">
+                © 2025 Loca-Tudo Campinas – Todos os direitos reservados.
+            </p>
+            <p class="footer-subtext">
+                Assistência técnica autorizada e locadora oficial Makita | Bosch | Dewalt.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://api.whatsapp.com/send?phone=5519997702782&text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es!%20%0A%0A%5BPor%20favor%2C%20enviar%20essa%20mensagem%5D" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="WhatsApp">
+        <img src="assets/whatsapp-icon.png" alt="WhatsApp">
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
